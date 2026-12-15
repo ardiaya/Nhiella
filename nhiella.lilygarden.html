@@ -26,6 +26,8 @@
   .fly{position:fixed;width:5px;height:5px;border-radius:50%;background:#fff3b0;box-shadow:0 0 10px 3px #fff3b088;animation:fly ease-in-out infinite alternate;pointer-events:none}
   @keyframes fly{from{opacity:.1;transform:translate(0,0)}to{opacity:.9;transform:translate(25px,-60px)}}
   @media (prefers-reduced-motion:reduce){.sway,.fly{animation:none}}
+  #message{width:min(760px,calc(100vw - 32px));margin:0 auto}
+  #message p{max-width:none;font-size:1.05rem;line-height:1.6;margin:10px 0}
 </style>
 </head>
 <body>
