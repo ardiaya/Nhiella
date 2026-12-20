@@ -28,17 +28,19 @@
   @media (prefers-reduced-motion:reduce){.sway,.fly{animation:none}}
   #message{width:min(760px,calc(100vw - 32px));margin:0 auto}
   #message p{max-width:none;font-size:1.05rem;line-height:1.6;margin:10px 0}
+  @media (max-width:600px){body{padding-top:90px}}
 </style>
 </head>
 <body>
+<svg aria-hidden="true" viewBox="-30 -30 60 60" style="position:fixed;top:14px;right:4vw;width:clamp(44px,7vw,80px);height:auto;filter:drop-shadow(0 0 14px #fdf6d0aa)"><circle r="28" fill="#fdf6d0"/></svg>
 <main id="card">
   <h1 id="title"></h1>
   <svg viewBox="0 0 400 440" role="img" aria-label="Bouquet of lily of the valley">
     <defs>
       <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8cc47a"/><stop offset="1" stop-color="#2f6b45"/></linearGradient>
-      <radialGradient id="bell" cx=".4" cy=".35" r=".8"><stop offset=".4" stop-color="#ffffff"/><stop offset="1" stop-color="#d5e8c6"/></radialGradient>
+      <radialGradient id="bell" cx=".4" cy=".35" r=".8"><stop offset=".35" stop-color="#ffffff"/><stop offset=".7" stop-color="#ffeef4"/><stop offset="1" stop-color="#f6bfd2"/></radialGradient>
     </defs>
-    <circle class="later" cx="340" cy="0" r="28" fill="#fdf6d0"/>
+    
     <g id="stems"></g>
     <g id="leaves" class="later" style="animation-delay:1s" fill="#4f8a5e"></g>
     <g id="roses"></g>
@@ -49,7 +51,7 @@
 </main>
 <script>
 // ===== PALITAN MO ITO =====
-const TITLE = "A little something for you🌸";
+const TITLE = "To my twin sister Nhiella";
 const MESSAGE = [
   "Thank you for making this year extra special. I honestly didn't expect that we would become this close.",
   "Thank you for being my rant buddy, my validator, and someone I can always count on. Words aren't enough to express how much I appreciate having you in my life.",
@@ -82,7 +84,7 @@ stems.forEach(([bx,cx,cy,ex,ey], i) => {
     g.setAttribute("class", "bloom");
     g.style.animationDelay = (1.2 + j*.2 + i*.1) + "s";
     g.innerHTML = `<g class="sway" style="animation-delay:-${i+j*.6}s"><g transform="scale(${1.1-j*.1})"><path d="M0 0q7 1 6 10" fill="none" stroke="#8fbf7f" stroke-width="2.5"/>
-      <path d="M6 9C-8 10-7 25-10 33q5-4 8 1q4-6 8 0q4-6 8 0q3-5 8-1C19 25 20 10 6 9Z" fill="url(#bell)" stroke="#b9ccaa" stroke-width="1.5"/></g></g>`;
+      <path d="M6 9C-8 10-7 25-10 33q5-4 8 1q4-6 8 0q4-6 8 0q3-5 8-1C19 25 20 10 6 9Z" fill="url(#bell)" stroke="#e3a9bf" stroke-width="1.5"/></g></g>`;
     spot.appendChild(g);
   });
 });
